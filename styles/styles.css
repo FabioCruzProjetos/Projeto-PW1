@@ -1,0 +1,62 @@
+:root {
+
+    --headerAndFooterBackgroundColour: #42155B;
+    --backGroundColor1: #794D91;
+    --backGroundColor2: #9B78AE;
+
+    --musicMainColour: #D9D96D;
+    --musicSecondaryColour: #FFFFAB;
+    --cinemaMainColour: #D9856D;
+    --cinemaSecondaryColour: #FFBEAB;
+    --theaterMainColour: #4D9A71;
+    --theaterSecondaryColour: #7BB897;
+
+    --mainTextColour: #DDD;
+    --secondaryTextColour: #222;
+
+    --mainTextSize: 1rem;
+    --halfMainSize: calc(var(--mainTextSize) * 0.5);
+    --quarterMainSize: calc(var(--mainTextSize) * 0.25);
+    --doubleMainSize: calc(var(--mainTextSize) * 2);
+
+    --mainTextFont: Arial;
+
+}
+
+header {
+    background-color: var(--headerAndFooterBackgroundColour);
+    color: var(--mainTextColour);
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+header h2 {
+    margin: 0;
+    padding: 0;
+    display: inline;
+}
+
+nav ul {
+    justify-content: center;
+    display: flex;
+    gap: var(--halfMainSize);
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    margin: var(--halfMainSize);
+}
+
+header a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header li {
+    border: 1px solid green;
+    padding: var(--halfMainSize);
+    font-size: var(--mainTextSize);
+    color: var(--mainTextColour);
+    margin: 0 0 var(--halfMainSize) 0;
+    background-color: inherit;
+}
